@@ -9,7 +9,6 @@ Normalizacion
 
 Unidad 4 
 [Unidad4Ejercicio8.zip](https://github.com/user-attachments/files/35880225/Unidad4Ejercicio8.zip)
-
 Foto de la Ejecucion
 <img width="848" height="436" alt="WhatsApp Image 2026-12-02 at 14 22 08" src="https://github.com/user-attachments/assets/5ff71feb-42be-44b7-bb8f-b255c9b4e4fa" />
 
